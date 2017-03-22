@@ -127,3 +127,26 @@ These are the three bash scripts that build the project, clean the output build 
 ## Resources ##
 
 #### root ####
+
+`highscores.txt`
+The text file where highscores are saved.
+
+`Swingame.icns, Swingame.ico`
+The icon files for swingame to include in the generated program.
+
+#### animations ####
+`splash.txt, startup.txt`
+The text file describing how to animate the splashscreen and startup for the battleships program.
+
+#### bundles ####
+`FileDialog.txt`
+The describing file for the open file dialog.
+
+`splash.txt`
+bundle description file for the splash screen layout.
+
+#### fonts ####
+`arial.ttf, cour.ttf, ffaccess.ttf, maven_pro_regular.ttf`
+the true-type fonts that the program uses.
+
+#### images ####
