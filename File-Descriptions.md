@@ -120,7 +120,7 @@ At the beginning of the project, the file tree looks like:
 
 ## Root directory ##
  
-_build.sh, clean.sh, run.sh_
+`build.sh, clean.sh, run.sh`
 
 These are the three bash scripts that build the project, clean the output build directory, and run the project with the correct flags.
 
