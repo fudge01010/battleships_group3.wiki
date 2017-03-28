@@ -6,15 +6,9 @@ Deployment Controller:
 
 There is a description for each section of code, explaining what it does. There is also a descriptive summary at the beginning of the code explaining the overall function of the class.
 
-`''' <summary>The DeploymentController controls the players actions during the deployment phase.</summary>`
-   ` ''' <summary>`
-    `''' Handles user input for the Deployment phase of the game.`
-    `''' </summary>`
-    `''' <remarks>`
-    `''' Involves selecting the ships, deloying ships, changing the direction`
-    `''' of the ships to add, randomising deployment, end then ending`
-    `''' deployment`
-    `''' </remarks>`
+`''' <summary> The DeploymentController controls the players actions during the deployment phase. </summary>`
+`''' <summary> Handles user input for the Deployment phase of the game.</summary>`
+`''' <remarks> Involves selecting the ships, deloying ships, changing the direction of the ships to add, randomising deployment, end then ending deployment </remarks>`
  
 
 Discovery Controller: 
