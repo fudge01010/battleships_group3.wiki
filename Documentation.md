@@ -4,6 +4,7 @@ Below is a short summary of each files notes with screenshot examples.
 
 Deployment Controller:
 There is a description for each section of code, explaining what it does. There is also a descriptive summary at the beginning of the code explaining the overall function of the class.
+
 `''' <summary>
 ''' The DeploymentController controls the players actions
 ''' during the deployment phase.
