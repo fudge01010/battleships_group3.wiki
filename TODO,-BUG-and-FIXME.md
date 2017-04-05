@@ -1,8 +1,8 @@
 List of TODO, BUG and FIXME in code
 
 Features
-•	Resize window
-•	Mute on menu
+•	Resize window.
+•	Mute on menu.
 •	Make music a ‘banger’ 
 •	Font larger
 •	Add name to save score.
