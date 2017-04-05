@@ -1,6 +1,7 @@
 List of TODO, BUG and FIXME in code
 
 Features
+
 •	Resize window
 
 •	Mute on menu
