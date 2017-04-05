@@ -18,27 +18,29 @@ Issues
 
 •	Doesn’t click where I click (y translates 4 down)
 
-o	Fix mouse positioning
+       o	Fix mouse positioning
 
 •	Button Labels?
 
-o	Hover for description
+       o	Hover for description
 
 •	What do up and across buttons do on ship placement?
 
-o	Info
+       o	Info
 
 •	“Ship cant fit on board”
 
-o	IDK
+       o	IDK
 
 •	Lags when you loose, returns to menu. Why?
 
-o	
+       o	
 
 •	Escape exits whole game.
 
-o	Confirmation
+       o	Confirmation
+
+
 
 Code conversion tools:
 
