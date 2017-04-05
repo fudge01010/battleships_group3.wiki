@@ -1,6 +1,6 @@
 List of TODO, BUG and FIXME in code
 
-Features
+## Features
 
 •	Resize window
 
@@ -14,7 +14,7 @@ Features
 
 •	Read/write scoreboards
 
-Issues
+## Issues
 
 •	Doesn’t click where I click (y translates 4 down)
 
