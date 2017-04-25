@@ -1,7 +1,8 @@
 ## How to use git branches when bugfixing and adding features ##
 
   
-You should always aim to create a new branch when fixing a bug or adding a new feature. It means that if there are merge issues later, the conflicting code can be isolated to a single feature, rather than bringing down all of the codebase.  Branching and re-merging isn't difficult, as long as care is taken. Follow the steps below! =]
+You should always aim to create a new branch when fixing a bug or adding a new feature. It means that if there are merge issues later, the conflicting code can be isolated to a single feature, rather than bringing down all of the codebase.  Branching and re-merging isn't difficult, as long as care is taken. While the wall of text below looks enormous, it's not all that complicated - I've just tried to explain *what* each command does so you can understand a little better.  
+Follow the steps below! =] 
 
 1. Identify your feature/bug. Check the trello board to identify what  bug/feature you are fixing. Be sure to add yourself to it, and move it to _in progress_ so we don't have two people working on the same code.
 
