@@ -22,11 +22,9 @@ Do this with: ```git checkout -b bug_highscore-fix master```.
 
 7. Check the changed files between master and your current branch with `git diff master <your-branch>`. If it's correct, you'll see a red line with `--` at the start, showing what was *deleted*, and a green line with `++` showing what you _added_. Git doesn't change lines, it deletes the old one and replaces it with your new one.
 
-8. If this is all correct, let's merge your changes. Checkout the master branch again with ```git checkout master```. 
- 
+8. If this is all correct, let's merge your changes. Checkout the master branch again with ```git checkout master```.  
 Follow it up with a ```git fetch``` to make sure if anyone else has made changes, they are there too.  
-Now merge your other branch with master: ```git merge <your-branch-name>```.  
-  
+Now merge your other branch with master: ```git merge <your-branch-name>```.    
 If it was successful, git will *fast-forward* master with the commits you made in your other branch. (essentially, all the commits you made in your other branch, it will apply those same commits one by one over master.)
 
 9. Finally, push your new, updated master! ```git push```
